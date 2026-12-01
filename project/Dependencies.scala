@@ -8,7 +8,7 @@ object Dependencies {
     "org.typelevel" %% "cats-effect"         % "3.6.4"  % Test,
     "org.typelevel" %% "cats-effect-testkit" % "3.6.4"  % Test,
     "org.typelevel" %% "cats-laws"           % "2.13.0" % Test,
-    "org.scalameta" %% "munit"               % "1.2.4"  % Test,
+    "org.scalameta" %% "munit"               % "1.3.6"  % Test,
     "org.typelevel" %% "munit-cats-effect"   % "2.2.1"  % Test,
     "org.typelevel" %% "discipline-munit"    % "2.0.0"  % Test,
     "org.scalameta" %% "munit-scalacheck"    % "1.3.1"  % Test,
@@ -21,7 +21,7 @@ object Dependencies {
 
   lazy val `prometheus4cats-testkit` = Seq(
     "org.typelevel" %% "cats-effect-testkit" % "3.6.4",
-    "org.scalameta" %% "munit"               % "1.2.4",
+    "org.scalameta" %% "munit"               % "1.3.6",
     "org.typelevel" %% "munit-cats-effect"   % "2.2.1",
     "org.scalameta" %% "munit-scalacheck"    % "1.3.1",
     "org.typelevel" %% "scalacheck-effect"   % "2.1.0"
