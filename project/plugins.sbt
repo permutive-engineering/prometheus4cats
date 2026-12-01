@@ -12,6 +12,6 @@ addSbtPlugin("com.github.sbt"                    % "sbt-ci-release"          % "
 addSbtPlugin("com.github.sbt"                    % "sbt-header"              % "5.11.0")
 addSbtPlugin("ch.epfl.scala"                     % "sbt-version-policy"      % "3.4.0")
 addSbtPlugin("org.typelevel"                     % "sbt-tpolecat"            % "0.5.7")
-addSbtPlugin("org.scalameta"                     % "sbt-mdoc"                % "2.9.2")
+addSbtPlugin("org.scalameta"                     % "sbt-mdoc"                % "2.9.3")
 addSbtPlugin("org.scalameta"                     % "sbt-scalafmt"            % "2.6.2")
 addSbtPlugin("com.alejandrohdezma"               % "sbt-laika-documentation" % "0.2.0")
